@@ -25,7 +25,7 @@ const HeroSection = () => {
         }}
       />
 
-      {/* Content — left aligned */}
+      {/* Content: left aligned */}
       <div className="relative z-10 w-full max-w-6xl mx-auto px-6 md:px-12 lg:px-20">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -46,9 +46,18 @@ const HeroSection = () => {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.4 }}
-            className="text-xl font-light text-foreground/90 mb-4"
+            className="text-xl font-light text-foreground/90 mb-1"
           >
-            CEO & Founder, Decibel Events
+            Founder & CEO, Decibel Events
+          </motion.p>
+
+          <motion.p
+            initial={{ opacity: 0, y: 15 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.5 }}
+            className="text-base font-light text-foreground/80 mb-4"
+          >
+            Founder, Decibel Studios <span className="text-primary px-1">|</span> Co-Founder, Decibel Experiential (dBX)
           </motion.p>
 
           <motion.p

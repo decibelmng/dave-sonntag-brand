@@ -14,7 +14,7 @@ const MentorshipSection = () => {
         >
           <img
             src={mentorshipPhoto}
-            alt="Dave Sonntag, event production mentor and CEO of Decibel Events"
+            alt="Dave Sonntag, event production mentor and Founder & CEO of Decibel Events"
             className="w-[150px] h-[150px] md:w-[180px] md:h-[180px] rounded-full object-cover mx-auto mb-8"
             style={{ objectPosition: "center 20%", boxShadow: "0 0 0 2px #ED1C24, 0 0 15px rgba(237,28,36,0.15)" }}
             loading="lazy"
@@ -25,7 +25,7 @@ const MentorshipSection = () => {
           <div className="mb-8" />
 
           <p className="text-base leading-[1.7] text-muted-foreground mb-10">
-            I got my start in events managing a trade show booth for the National Park Foundation. Twenty-three years later, I'm still learning. If you're early in your event production career and looking for guidance — on building a firm, navigating government contracting, or just figuring out the industry — I'm happy to make time for a conversation.
+            I got my start in events managing a trade show booth for the National Park Foundation. Twenty-three years later, I'm still learning. If you're early in your event production career and looking for guidance on building a firm, navigating government contracting, or just figuring out the industry, I'm happy to make time for a conversation.
           </p>
 
           <a

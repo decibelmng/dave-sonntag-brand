@@ -88,7 +88,7 @@ const ContactSection = () => {
           transition={{ duration: 0.8 }}
         >
           <div className="flex flex-col md:flex-row gap-16">
-            {/* Left — 45% */}
+            {/* Left: 45% */}
             <div className="md:w-[45%]">
               <h2 className="text-3xl font-bold text-foreground mb-2">Get in Touch</h2>
               <div className="flex justify-start"><SectionHeadingAccent /></div>
@@ -115,7 +115,7 @@ const ContactSection = () => {
               <p className="text-sm text-muted-foreground/50 mt-12 leading-relaxed">Based in Washington, DC<br/>Serving clients nationwide</p>
             </div>
 
-            {/* Right — 55% */}
+            {/* Right: 55% */}
             <div className="md:w-[55%]">
               {submitted ? (
                 <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="text-center py-16">

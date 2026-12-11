@@ -9,7 +9,7 @@ const topics = [
   "What corporate event buyers look for in a production partner",
   "AI and technology's impact on event production and scenic design",
   "Building a boutique firm in a large-agency market",
-  "15 years behind the Library of Congress National Book Festival",
+  "Operations and logistics for the Library of Congress National Book Festival since 2009",
 ];
 
 const MediaSection = () => {
@@ -17,7 +17,7 @@ const MediaSection = () => {
     <section id="media" className="py-24 md:py-36 px-6 bg-background">
       <div className="max-w-6xl mx-auto">
         <div className="flex flex-col md:flex-row gap-12 md:gap-16">
-          {/* Left — 35% */}
+          {/* Left: 35% */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -36,7 +36,7 @@ const MediaSection = () => {
             </div>
           </motion.div>
 
-          {/* Right — 65% */}
+          {/* Right: 65% */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
